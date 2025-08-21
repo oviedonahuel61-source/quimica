@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Química Interactiva: Tabla Periódica y Configuración Electrónica</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>⚛️ Química</h1>
+        <p class="intro" data-lang="intro">Explora la Tabla Periódica, descubre la configuración electrónica de los elementos y pon a prueba tus conocimientos con nuestra trivia.</p>
+        <div class="header-controls">
+            <button id="theme-toggle" data-lang="theme-toggle">Modo Oscuro</button>
+            <select id="language-selector">
+                <option value="es">Español</option>
+                <option value="en">English</option>
+            </select>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección de contacto -->
+        <section id="contact-section">
+            <h2 data-lang="tituloContacto">📩 Contáctanos</h2>
+            <form id="contact-form">
+                <label for="name" data-lang="labelNombre">Nombre:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email" data-lang="labelEmail">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message" data-lang="labelMensaje">Mensaje:</label>
+                <textarea id="message" name="message" required></textarea>
+
+                <button type="submit" data-lang="enviarMensaje">Enviar Mensaje</button>
+            </form>
+        </section>
+
+        <!-- Sección de información -->
+        <section id="info-section">
+            <h2 data-lang="fundamentos">Conceptos Fundamentales</h2>
+
+            <div class="concepto">
+                <h3 data-lang="queEsConfiguracion">¿Qué es la Configuración Electrónica?</h3>
+                <p data-lang="definicionConfiguracion">
+                    La <strong>configuración electrónica</strong> describe cómo se distribuyen los electrones en los orbitales atómicos de un átomo. Sigue principios clave como el de Aufbau (llenado de orbitales de menor a mayor energía), el de exclusión de Pauli (máximo de dos electrones por orbital con espines opuestos) y la regla de Hund (electrones desapareados primero).
+                </p>
+            </div>
+
+            <div class="concepto">
+                <h3 data-lang="queEsTabla">¿Qué es la Tabla Periódica?</h3>
+                <p data-lang="definicionTabla">
+                    La <strong>Tabla Periódica</strong> organiza los elementos químicos por su número atómico y propiedades químicas similares. Está organizada en <strong>grupos</strong> (columnas) y <strong>períodos</strong> (filas), permitiendo predecir el comportamiento de un elemento basándose en su posición.
+                </p>
+            </div>
+        </section>
+
+        <section id="tabla-section">
+            <h2 data-lang="tituloTabla">Tabla Periódica Interactiva</h2>
+            <p class="instruccion" data-lang="instruccionTabla">Haz clic en cualquier elemento para ver sus detalles.</p>
+        
+            <div id="grid-container">
+                <div id="tabla-periodica"></div>
+            </div>
+        
+            <div id="info-elemento">
+                <h3 data-lang="detallesElemento">Detalles del Elemento</h3>
+                <p data-lang="parrafoElemento">Elemento: <span id="nombre"></span></p>
+                <p data-lang="parrafoSimbolo">Símbolo: <span id="simbolo"></span></p>
+                <p data-lang="parrafoNumero">Número Atómico: <span id="numero-atomico"></span></p>
+                <p data-lang="parrafoConfiguracion">Configuración Electrónica: <span id="configuracion"></span></p>
+            </div>
+        </section>
+        <!-- Sección de trivia -->
+        <section id="trivia-section">
+            <h2 data-lang="tituloTrivia">🧠 Trivia Química</h2>
+            <div id="trivia">
+                <p id="pregunta"></p>
+                <div id="opciones"></div>
+                <p id="resultado"></p>
+                <button id="siguiente-btn" data-lang="siguiente-pregunta">Siguiente Pregunta</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Copyright MMJYC;D</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
